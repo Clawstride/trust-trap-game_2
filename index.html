@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trust Trap</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- START SCREEN -->
+<div class="container" id="startScreen">
+    <h1 class="title">Trust Trap</h1>
+    <p class="subtitle">Psychological Decision Simulator</p>
+
+    <div class="game-box">
+        <p>
+            You will face realistic situations where trust is tested.
+            Not every situation is clearly safe or risky.
+        </p>
+
+        <ul>
+            <li>Trust → Can be safe or dangerous</li>
+            <li>Question → Balanced thinking</li>
+            <li>Reject → Safe but not always correct</li>
+        </ul>
+
+        <button class="btn reject" onclick="startGame()">Start Simulation</button>
+    </div>
+</div>
+
+<!-- GAME -->
+<div class="container" id="gameScreen" style="display:none;">
+    <h1 class="title">Trust Trap</h1>
+
+    <div class="game-box">
+        <p id="timer"></p>
+
+        <div id="scenarioBox" class="card"></div>
+
+        <div class="buttons">
+            <button class="btn trust" onclick="choose('trust')">Trust</button>
+            <button class="btn question" onclick="choose('question')">Question</button>
+            <button class="btn reject" onclick="choose('reject')">Reject</button>
+        </div>
+
+        <p id="feedback"></p>
+        <p id="score">Score: 0</p>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
